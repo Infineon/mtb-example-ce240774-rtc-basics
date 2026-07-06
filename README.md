@@ -5,7 +5,7 @@ This example demonstrates the use of the real-time clock (RTC) in the Infineon M
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce240774-rtc-basics)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDA3NzQiLCJTcGVjIE51bWJlciI6IjAwMi00MDc3NCIsIkRvYyBUaXRsZSI6IlBETDogUmVhbC10aW1lIGNsb2NrIChSVEMpIGJhc2ljcyIsInJpZCI6ImtvamkubWl6dW1vdG9AaW5maW5lb24uY29tIiwiRG9jIHZlcnNpb24iOiIyLjIuMCIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJBVVRPIiwiRG9jIEZhbWlseSI6IkFVVE8gTUNVIn0=)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDA3NzQiLCJTcGVjIE51bWJlciI6IjAwMi00MDc3NCIsIkRvYyBUaXRsZSI6IlBETDogUmVhbC10aW1lIGNsb2NrIChSVEMpIGJhc2ljcyIsInJpZCI6ImtvamkubWl6dW1vdG9AaW5maW5lb24uY29tIiwiRG9jIHZlcnNpb24iOiIyLjMuMCIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJBVVRPIiwiRG9jIEZhbWlseSI6IkFVVE8gTUNVIn0=)
 
 ## Requirements
 
@@ -293,6 +293,7 @@ Document title: *CE240774* – *PDL: Real-time clock (RTC) basics*
 | 2.0.0   | Updated to support ModusToolbox&trade; software v3.4      |
 | 2.1.0   | Added support for KIT_T2G-B-H_EVK, KIT_T2G-B-H_LITE, KIT_XMC52_EVK and KIT_T2G_C-2D-4M_LITE, and updated to support ModusToolbox&trade; v3.6 |
 | 2.2.0   | Added support for KIT_T2G_B-H-16M_LITE, and updated to support ModusToolbox&trade; v3.7 |
+  2.3.0   | Updated design.modus of the KIT_T2G_B-H-16M_LITE and KIT_T2G_C-2D-4M_LITE for addressing CLK warning      |
 <br>
 
 All referenced product or service names and trademarks are the property of their respective owners.
