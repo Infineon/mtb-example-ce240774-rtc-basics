@@ -133,7 +133,7 @@ static cy_stc_rtc_config_t current_time;
 static cy_stc_rtc_dst_t dst_time;
 const cy_stc_sysint_t IRQ_CFG_RTC_ALARM2 =
 {
-    .intrSrc = ((NvicMux3_IRQn << 16) | srss_interrupt_backup_IRQn),
+    .intrSrc = (cy_sysint_int_src_t)((NvicMux3_IRQn << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | srss_interrupt_backup_IRQn),
     .intrPriority = 0u,
 };
 
